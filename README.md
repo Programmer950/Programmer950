@@ -1,12 +1,12 @@
-<!-- Animated Wave Header -->
+<!-- Animated Wave Header (Fixed) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Programmer950&fontSize=55&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20Engineering%20Student%20%7C%20Backend%20%7C%20Cloud%20%7C%20Cybersecurity%20%7C%20AI&descAlignY=58&descSize=16" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Programmer950&fontSize=55&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=CS%20and%20Engineering%20Student%20%7C%20Backend%20%7C%20Cloud%20%7C%20Cybersecurity%20%7C%20AI&descAlignY=58&descSize=16" width="100%"/>
 </p>
 
-<!-- Animated Typing SVG -->
+<!-- Animated Typing SVG (Fixed) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&random=false&width=650&lines=Building+scalable+applications+%26+automation+tools;Exploring+Cybersecurity+%26+Cloud+Security;Designing+AI-powered+systems+%26+APIs;Solving+real-world+problems+through+technology" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&random=false&width=650&lines=Building+scalable+applications+and+automation+tools;Exploring+Cybersecurity+and+Cloud+Security;Designing+AI-powered+systems+and+APIs;Solving+real-world+problems+through+technology" alt="Typing SVG" />
   </a>
 </p>
 
