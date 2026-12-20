@@ -18,9 +18,13 @@
 
 ### Focus
 
-- **Cybersecurity & Cloud Security** — Hardening, CTF infrastructure, and cloud posture.
-- **Backend & Distributed Systems** — High-throughput APIs, real-time architectures, and system design.
-- **AI & Automation** — Applied ML, agent workflows, and developer tooling.
+- Cybersecurity & Cloud Security
+- Backend Engineering
+- Artificial Intelligence & Machine Learning
+- System Design & Distributed Systems
+- Developer Tools & Automation
+- Open Source
+- Hackathons & Product Building
 
 ---
 
@@ -44,5 +48,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Programmer950&bg_color=0d1117&color=c0caf5&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&hide_border=true" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/7aa2f7/Programmer950" alt="Programmer950's Contribution Chart" width="95%" />
 </p>
