@@ -1,40 +1,89 @@
-# 👋 Hi, I'm Programmer950
+<!-- Animated Wave Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=200&section=header&text=Programmer950&fontSize=55&fontColor=c0caf5&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20Engineering%20Student%20%7C%20Backend%20%7C%20Cloud%20%7C%20Cybersecurity%20%7C%20AI&descAlignY=58&descSize=16" width="100%"/>
+</p>
 
-🎓 Computer Science & Engineering Student
+<!-- Animated Typing SVG -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&random=false&width=650&lines=Building+scalable+applications+%26+automation+tools;Exploring+Cybersecurity+%26+Cloud+Security;Designing+AI-powered+systems+%26+APIs;Solving+real-world+problems+through+technology" alt="Typing SVG" />
+  </a>
+</p>
 
-🔐 Interested in Cybersecurity, Backend Engineering, Cloud Technologies, and Artificial Intelligence
+<!-- Profile Views / Quick Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Programmer950&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Programmer950?label=Followers&style=for-the-badge&color=bb9af7&logo=github" alt="Followers" />
+</p>
 
-🚀 Building scalable applications, automation tools, AI-powered systems, and solving real-world problems through technology.
+<br/>
 
-## 💡 Interests
+## ⚡ About Me
 
-- Cybersecurity & Cloud Security
-- Backend Engineering
-- Artificial Intelligence & Machine Learning
-- System Design & Distributed Systems
-- Developer Tools & Automation
-- Open Source
-- Hackathons & Product Building
+```yaml
+name: Programmer950
+education: Computer Science & Engineering Student
+focus:
+  - Cybersecurity & Cloud Security
+  - Backend Engineering & Distributed Systems
+  - Artificial Intelligence & Machine Learning
+  - Developer Tools, Automation & Open Source
+mission: Building things that matter.
+```
 
-## ⚡ Tech Stack
+---
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+## 🛠️ Tech Stack
 
-## 📊 GitHub Stats
+<div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=Programmer950&theme=tokyonight&hide_border=true&show_icons=true)
+**Languages & Frameworks**  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=Programmer950&theme=tokyonight&hide_border=true)
+**Databases & Cloud / DevOps**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Programmer950&theme=tokyonight&hide_border=true&layout=compact)
+</div>
 
+---
 
-> # Building things that matter.
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Programmer950&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Programmer950&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Programmer950&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
+</p>
+
+<!-- Contribution Activity Graph -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Programmer950&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+</p>
+
+---
+
+## 🎯 Core Interests
+
+| Domain | What I Enjoy Building |
+| :--- | :--- |
+| **🔐 Security** | Cybersecurity, Cloud Security, & Hardening |
+| **⚙️ Backend** | System Design, Distributed Systems, & APIs |
+| **🤖 AI / ML** | Intelligent Automation & AI-Powered Systems |
+| **🚀 Product** | Developer Tools, Open Source, & Hackathons |
+
+<br/>
+
+<!-- Animated Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:7aa2f7,100:bb9af7&height=120&section=footer&text=Building%20things%20that%20matter.&fontSize=24&fontColor=c0caf5&animation=twinkling&fontAlignY=65" width="100%"/>
+</p>
