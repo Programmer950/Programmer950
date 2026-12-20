@@ -12,16 +12,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Programmer950-1a1b26?style=for-the-badge&logo=github&logoColor=c0caf5)](https://github.com/Programmer950)
 
+<p>CS &amp; Engineering student building backend systems, cloud security tooling, and applied AI.</p>
+
 </div>
-
----
-
-### Focus
-
-- **Security** — Cloud security posture, hardening, and offensive/defensive fundamentals.
-- **Backend & Systems** — API architecture, distributed systems, and scalable data pipelines.
-- **AI Engineering** — Applied ML, agent workflows, and developer automation.
-- **Open Source** — Developer tools, hackathons, and shipping production code.
 
 ---
 
@@ -29,15 +22,39 @@
 
 <div align="left">
 
+**Languages**  
 ![Python](https://img.shields.io/badge/Python-1a1b26?style=for-the-badge&logo=python&logoColor=7aa2f7)
+![Go](https://img.shields.io/badge/Go-1a1b26?style=for-the-badge&logo=go&logoColor=7aa2f7)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1b26?style=for-the-badge&logo=typescript&logoColor=7aa2f7)
+![JavaScript](https://img.shields.io/badge/JavaScript-1a1b26?style=for-the-badge&logo=javascript&logoColor=7aa2f7)
 ![C++](https://img.shields.io/badge/C++-1a1b26?style=for-the-badge&logo=cplusplus&logoColor=7aa2f7)
-![React](https://img.shields.io/badge/React-1a1b26?style=for-the-badge&logo=react&logoColor=7aa2f7)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a1b26?style=for-the-badge&logo=fastapi&logoColor=7aa2f7)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b26?style=for-the-badge&logo=postgresql&logoColor=bb9af7)
-![MongoDB](https://img.shields.io/badge/MongoDB-1a1b26?style=for-the-badge&logo=mongodb&logoColor=bb9af7)
-![Docker](https://img.shields.io/badge/Docker-1a1b26?style=for-the-badge&logo=docker&logoColor=7aa2f7)
-![Azure](https://img.shields.io/badge/Azure-1a1b26?style=for-the-badge&logo=microsoftazure&logoColor=7aa2f7)
+![Java](https://img.shields.io/badge/Java-1a1b26?style=for-the-badge&logo=openjdk&logoColor=7aa2f7)
+![C](https://img.shields.io/badge/C-1a1b26?style=for-the-badge&logo=c&logoColor=7aa2f7)
+
+**Backend & Frontend**  
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1b26?style=for-the-badge&logo=fastapi&logoColor=bb9af7)
+![Flask](https://img.shields.io/badge/Flask-1a1b26?style=for-the-badge&logo=flask&logoColor=bb9af7)
+![Django](https://img.shields.io/badge/Django-1a1b26?style=for-the-badge&logo=django&logoColor=bb9af7)
+![Gin](https://img.shields.io/badge/Go_Gin-1a1b26?style=for-the-badge&logo=gin&logoColor=bb9af7)
+![React](https://img.shields.io/badge/React-1a1b26?style=for-the-badge&logo=react&logoColor=bb9af7)
+![React Native](https://img.shields.io/badge/React_Native-1a1b26?style=for-the-badge&logo=react&logoColor=bb9af7)
+
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b26?style=for-the-badge&logo=postgresql&logoColor=7aa2f7)
+![MySQL](https://img.shields.io/badge/MySQL-1a1b26?style=for-the-badge&logo=mysql&logoColor=7aa2f7)
+![MongoDB](https://img.shields.io/badge/MongoDB-1a1b26?style=for-the-badge&logo=mongodb&logoColor=7aa2f7)
+![Redis](https://img.shields.io/badge/Redis-1a1b26?style=for-the-badge&logo=redis&logoColor=7aa2f7)
+![Firebase](https://img.shields.io/badge/Firebase-1a1b26?style=for-the-badge&logo=firebase&logoColor=7aa2f7)
+
+**Cloud, DevOps & Systems**  
+![Docker](https://img.shields.io/badge/Docker-1a1b26?style=for-the-badge&logo=docker&logoColor=bb9af7)
+![Linux](https://img.shields.io/badge/Linux-1a1b26?style=for-the-badge&logo=linux&logoColor=bb9af7)
+![Nginx](https://img.shields.io/badge/Nginx-1a1b26?style=for-the-badge&logo=nginx&logoColor=bb9af7)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1b26?style=for-the-badge&logo=githubactions&logoColor=bb9af7)
+![Azure](https://img.shields.io/badge/Azure-1a1b26?style=for-the-badge&logo=microsoftazure&logoColor=bb9af7)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_R2-1a1b26?style=for-the-badge&logo=cloudflare&logoColor=bb9af7)
 ![Git](https://img.shields.io/badge/Git-1a1b26?style=for-the-badge&logo=git&logoColor=bb9af7)
+![ESP32](https://img.shields.io/badge/ESP32-1a1b26?style=for-the-badge&logo=espressif&logoColor=bb9af7)
 
 </div>
 
