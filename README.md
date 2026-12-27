@@ -52,13 +52,11 @@
 
 ---
 
-### Coding & Security Profiles
+### Profiles
 
 <p align="center">
   <a href="https://leetcode.com/u/6zcW8bmeQ6/">
     <img src="https://leetcard.jacoblin.cool/6zcW8bmeQ6?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" width="48%" />
   </a>
-  <a href="https://tryhackme.com/p/Programmer950">
-    <img src="https://img.shields.io/badge/TryHackMe-Programmer950-1a1b26?style=for-the-badge&logo=tryhackme&logoColor=c0caf5" alt="TryHackMe Profile" />
-  </a>
+ <a href="https://tryhackme.com/p/Programmer950">TryHackMe Profile ↗</a>
 </p>
