@@ -1,52 +1,73 @@
-<div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1a1b26,100:0d1117&height=120&section=header&text=Programmer950&fontSize=48&fontColor=c0caf5&animation=fadeIn&fontAlignY=52" width="100%" />
+<!-- ========================================= -->
+<!--             NEON SYNTHWAVE                -->
+<!-- ========================================= -->
 
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/Programmer950">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=CS+and+Engineering+Student;Backend+Systems+and+Distributed+APIs;Cybersecurity+and+Cloud+Security;AI+Engineering+and+Automation+Tools" alt="Typing SVG" />
-</a>
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="./assets/neon-code-sunset.webp" width="100%" alt="Neon Code Sunset"/>
+</p>
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Programmer950-1a1b26?style=for-the-badge&logo=github&logoColor=c0caf5)](https://github.com/Programmer950)
-
-</div>
-
----
-
-### Focus
-
-- Cybersecurity & Cloud Security
-- Backend Engineering
-- Artificial Intelligence & Machine Learning
-- System Design & Distributed Systems
-- Developer Tools & Automation
-- Open Source
-- Hackathons & Product Building
-
----
-
-### Stack
+<!-- INTRO -->
+<h1 align="center">Programmer950</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,go,ts,js,cpp,java,c,fastapi,flask,django,react,postgres,mysql,mongodb,redis,firebase,docker,linux,nginx,githubactions,azure,cloudflare,git,arduino&theme=dark&perline=12" alt="Tech Stack" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Building+things+that+matter;Exploring+systems+and+technology;Always+learning.+Always+building." alt="Typing SVG"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CODE-CYAN-00E5FF?style=for-the-badge&labelColor=080B18"/>
+  <img src="https://img.shields.io/badge/EXPLORE-MAGENTA-FF35D3?style=for-the-badge&labelColor=080B18"/>
+  <img src="https://img.shields.io/badge/BUILD-ORANGE-FF9E36?style=for-the-badge&labelColor=080B18"/>
 </p>
 
 ---
 
-### Analytics
+<!-- TECH STACK -->
+<h2 align="center">⌨️ Tech Stack</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Programmer950&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&icon_color=7aa2f7&text_color=c0caf5&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Programmer950&theme=tokyonight&hide_border=true&background=0d1117&ring=7aa2f7&fire=bb9af7&currStreakLabel=7aa2f7" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=python,java,go,c,cpp,js,react,fastapi,django,postgres,redis,docker,azure,linux,git&theme=dark" alt="Tech Stack"/>
+</p>
+
+---
+
+<!-- GITHUB STATS -->
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Programmer950&show_icons=true&hide_border=true&bg_color=080B18&title_color=00E5FF&icon_color=FF35D3&text_color=C8D6F0&ring_color=FF35D3" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Programmer950&layout=compact&hide_border=true&bg_color=080B18&title_color=00E5FF&text_color=C8D6F0" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Programmer950&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2f7&text_color=c0caf5&langs_count=8" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=Programmer950&hide_border=true&background=080B18&ring=FF35D3&fire=FF9E36&currStreakLabel=00E5FF&sideLabels=C8D6F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71809D" alt="GitHub Streak"/>
 </p>
 
+---
+
+<!-- CODING & SECURITY -->
+<h2 align="center">⚡ Coding & Security Profiles</h2>
+
 <p align="center">
-  <img src="https://ghchart.rshah.org/7aa2f7/Programmer950" alt="Programmer950's Contribution Chart" width="95%" />
+  <a href="https://leetcode.com/u/6zcW8bmeQ6/">
+    <img src="https://leetcard.jacoblin.cool/6zcW8bmeQ6?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" width="48%" alt="LeetCode Stats"/>
+  </a>
+  <a href="https://tryhackme.com/p/Programmer950">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/Programmer950.png" width="48%" alt="TryHackMe Badge"/>
+  </a>
+</p>
+
+---
+
+<!-- CONTRIBUTION GRAPH -->
+<h2 align="center">🌌 Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Programmer950&bg_color=080B18&color=00E5FF&line=FF35D3&point=FF9E36&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:FF35D3,100:FF9E36&height=100&section=footer" width="100%" alt="Footer"/>
 </p>
