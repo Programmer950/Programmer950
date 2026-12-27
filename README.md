@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:080B18,35:17113A,70:54205C,100:00E5FF&section=header" />
 
-<br/>
+# Programmer950
 
 **Always Learning. Always Building.**
 
@@ -19,26 +19,15 @@
 
 ---
 
-## > whoami
+## About
 
-```yaml
-username: Programmer950
-role: Computer Science Student
+I'm a Computer Science student interested in understanding how software works beyond the surface.
 
-interests:
-  - Backend Engineering
-  - Systems & Infrastructure
-  - Cloud Computing
-  - Cybersecurity
-  - Developer Tools
-
-currently: Learning, experimenting, and building.
-philosophy: Understand how things work. Then build them better.
-```
+I spend my time exploring backend development, systems, cloud infrastructure and cybersecurity. I enjoy experimenting with technologies, solving problems and building things that help me learn.
 
 ---
 
-## > tech_stack
+## Tech Stack
 
 <div align="center">
 
@@ -48,7 +37,7 @@ philosophy: Understand how things work. Then build them better.
 
 ---
 
-## > github_overview
+## GitHub Overview
 
 <div align="center">
 
@@ -63,7 +52,7 @@ philosophy: Understand how things work. Then build them better.
 
 ---
 
-## > coding_and_security
+## Coding & Security
 
 <div align="center">
 
@@ -74,18 +63,6 @@ philosophy: Understand how things work. Then build them better.
 <br/><br/>
 
 [**TryHackMe Profile ↗**](https://tryhackme.com/p/Programmer950)
-
-</div>
-
----
-
-## > connect
-
-<div align="center">
-
-[GitHub](https://github.com/Programmer950) ·
-[LeetCode](https://leetcode.com/u/6zcW8bmeQ6/) ·
-[TryHackMe](https://tryhackme.com/p/Programmer950)
 
 </div>
 
