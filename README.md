@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Building+things+that+matter;Exploring+systems+and+technology;Always+learning.+Always+building." alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Building+things+that+matter;Exploring+systems+and+technology;Always+learning.+Always+building" alt="Typing Animation"/>
 </p>
 
 <p align="center">
