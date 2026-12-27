@@ -1,9 +1,9 @@
 
 <!-- ========================================= -->
-<!--             NEON SYNTHWAVE                -->
+<!--              NEON SYNTHWAVE               -->
 <!-- ========================================= -->
 
-<!-- HEADER BANNER -->
+<!-- BANNER -->
 <p align="center">
   <img src="./assets/neon-code-sunset.webp" width="100%" alt="Neon Code Sunset"/>
 </p>
@@ -51,11 +51,24 @@
 
 <p align="center">
   <a href="https://leetcode.com/u/6zcW8bmeQ6/">
-    <img src="https://leetcard.jacoblin.cool/6zcW8bmeQ6?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0&radius=12" width="48%" alt="LeetCode Stats"/>
+    <img src="https://leetcard.jacoblin.cool/6zcW8bmeQ6?theme=dark&font=JetBrains_Mono&ext=heatmap" width="48%" alt="LeetCode Stats"/>
   </a>
   <a href="https://tryhackme.com/p/Programmer950">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/Programmer950.png" width="48%" alt="TryHackMe Badge"/>
+    <img src="https://img.shields.io/badge/TryHackMe-Programmer950-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe Profile"/>
   </a>
+</p>
+
+---
+
+<!-- SNAKE CONTRIBUTIONS -->
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Programmer950/Programmer950/output/github-snake.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Programmer950/Programmer950/output/github-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Programmer950/Programmer950/output/github-snake.svg" width="100%"/>
+  </picture>
 </p>
 
 ---
