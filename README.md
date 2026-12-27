@@ -1,47 +1,96 @@
 
-<!-- NEON SUNSET PROFILE -->
+<div align="center">
 
-![Neon Sunset](https://capsule-render.vercel.app/api?type=waving&height=220&text=Programmer950&fontSize=55&fontColor=00E5FF&fontAlignY=38&animation=fadeIn&color=0:080B18,35:32105B,70:AD267D,100:FF9E36)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:080B18,35:17113A,70:54205C,100:00E5FF&section=header" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=550&lines=Building+things+that+matter;Exploring+systems+and+technology;Always+learning.+Always+building" alt="Typing animation"/>
-</p>
+<br/>
 
-<p align="center">
-  ![BUILD](https://img.shields.io/badge/BUILD-00E5FF?style=for-the-badge&labelColor=080B18)
-  ![EXPLORE](https://img.shields.io/badge/EXPLORE-FF35D3?style=for-the-badge&labelColor=080B18)
-  ![CREATE](https://img.shields.io/badge/CREATE-FF9E36?style=for-the-badge&labelColor=080B18)
-</p>
+**Always Learning. Always Building.**
 
----
+<img src="https://img.shields.io/badge/BUILD-00E5FF?style=for-the-badge&labelColor=080B18" />
+<img src="https://img.shields.io/badge/EXPLORE-FF35D3?style=for-the-badge&labelColor=080B18" />
+<img src="https://img.shields.io/badge/CREATE-FF9E36?style=for-the-badge&labelColor=080B18" />
 
-## 📊 GitHub Overview
+<br/><br/>
 
-![Followers](https://img.shields.io/github/followers/Programmer950?style=for-the-badge&color=00E5FF&labelColor=080B18)
-![Stars](https://img.shields.io/github/stars/Programmer950?style=for-the-badge&color=FF35D3&labelColor=080B18)
+<img src="https://komarev.com/ghpvc/?username=Programmer950&style=for-the-badge&color=00E5FF&label=PROFILE+VIEWS" />
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Visit_Profile-00E5FF?style=for-the-badge&logo=github&labelColor=080B18)](https://github.com/Programmer950)
+</div>
 
 ---
 
-## ⌨️ Tech Stack
+## > whoami
 
-![Tech Stack](https://skillicons.dev/icons?i=python,java,go,c,cpp,js,react,fastapi,django,postgres,redis,docker,azure,linux,git&theme=dark)
+```yaml
+username: Programmer950
+role: Computer Science Student
+
+interests:
+  - Backend Engineering
+  - Systems & Infrastructure
+  - Cloud Computing
+  - Cybersecurity
+  - Developer Tools
+
+currently: Learning, experimenting, and building.
+philosophy: Understand how things work. Then build them better.
+```
 
 ---
 
-## ⚡ Coding & Security Profiles
+## > tech_stack
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-6zcW8bmeQ6-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=080B18)](https://leetcode.com/u/6zcW8bmeQ6/)
+<div align="center">
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Programmer950-FF35D3?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=080B18)](https://tryhackme.com/p/Programmer950)
+<img src="https://skillicons.dev/icons?i=python,java,go,c,js,react,fastapi,django,postgres,redis,docker,azure,linux,git,github,vscode&perline=8&theme=dark" alt="Tech Stack" />
 
----
-
-## 🌌 GitHub Activity
-
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=Programmer950&bg_color=080B18&color=00E5FF&line=FF35D3&point=FF9E36&area=true&hide_border=true)
+</div>
 
 ---
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:FF35D3,100:FF9E36&height=100&section=footer)
+## > github_overview
+
+<div align="center">
+
+<a href="https://github.com/Programmer950">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Programmer950&show_icons=true&hide_border=true&bg_color=080B18&title_color=00E5FF&icon_color=FF35D3&text_color=C8D6F0&ring_color=FF9E36" alt="GitHub Stats" />
+</a>
+<a href="https://github.com/Programmer950">
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Programmer950&layout=compact&hide_border=true&bg_color=080B18&title_color=00E5FF&text_color=C8D6F0" alt="Top Languages" />
+</a>
+
+</div>
+
+---
+
+## > coding_and_security
+
+<div align="center">
+
+<a href="https://leetcode.com/u/6zcW8bmeQ6/">
+<img src="https://leetcard.jacoblin.cool/6zcW8bmeQ6?theme=dark&font=JetBrains%20Mono&ext=heatmap" width="500" alt="LeetCode Stats" />
+</a>
+
+<br/><br/>
+
+[**TryHackMe Profile ↗**](https://tryhackme.com/p/Programmer950)
+
+</div>
+
+---
+
+## > connect
+
+<div align="center">
+
+[GitHub](https://github.com/Programmer950) ·
+[LeetCode](https://leetcode.com/u/6zcW8bmeQ6/) ·
+[TryHackMe](https://tryhackme.com/p/Programmer950)
+
+</div>
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00E5FF,40:54205C,75:17113A,100:080B18&section=footer" />
+
+</div>
